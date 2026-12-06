@@ -147,9 +147,14 @@ export default function Home() {
               Competency Tracker
             </h3>
             <p className="mt-3 leading-7 text-zinc-700">
-              Migrating a business application from Microsoft Power Apps to a
-              custom .NET solution using C#, .NET Core, Blazor, Fluent UI, and
-              SharePoint.
+              Led the development and evolution of a business application,
+              initially built with Microsoft Power Apps and later migrated to a
+              custom .NET application using Blazor, Fluent UI, Azure SQL
+              Database, and SharePoint. Developed core business logic, reusable
+              UI components, data workflows, and application features using a
+              layered architecture. Managed source control and feature branching
+              with Git and leveraged GitHub Copilot to improve development
+              efficiency.
             </p>
           </article>
         </div>
