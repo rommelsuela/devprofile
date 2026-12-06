@@ -86,6 +86,13 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+      <head>
+        <meta
+          name="google-site-verification"
+          content="RadO7n7wj6OZDN0VSk8EpmOIpHAxMrxBAnNucvW5Sjo"
+        />
+        <link rel="icon" href="/favicon.ico" />
+      </head>
       <body className="flex min-h-full flex-col">
         <Navbar />
         {children}
